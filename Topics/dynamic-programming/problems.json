@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-11-22T16:37:54.157Z",
+  "updatedAt": "2026-11-28T17:04:11.782Z",
   "problems": [
     {
       "frontendId": "10",
@@ -1224,6 +1224,26 @@
           "path": "3882-minimum-xor-path-in-a-grid/3882-minimum-xor-path-in-a-grid.py",
           "sha": "cde5bd255ff235c15c9cb974c10a3e533cc0b603",
           "lastSyncedAt": "2026-11-12T18:02:24.803Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3946",
+      "title": "Maximum Number of Items From Sale I",
+      "slug": "maximum-number-of-items-from-sale-i",
+      "problemName": "3946-maximum-number-of-items-from-sale-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-number-of-items-from-sale-i/",
+      "folderPath": "3946-maximum-number-of-items-from-sale-i/",
+      "readmePath": "3946-maximum-number-of-items-from-sale-i/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3946-maximum-number-of-items-from-sale-i.py",
+          "path": "3946-maximum-number-of-items-from-sale-i/3946-maximum-number-of-items-from-sale-i.py",
+          "sha": "217d87afa8cff0d3831e1cea79f4d557748a32a8",
+          "lastSyncedAt": "2026-11-28T17:04:11.782Z"
         }
       ]
     }
