@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-11-28T17:05:26.235Z",
+  "updatedAt": "2026-11-28T17:05:45.283Z",
   "problems": [
     {
       "frontendId": "10",
@@ -903,7 +903,7 @@
           "filename": "2911-minimum-changes-to-make-k-semi-palindromes.py",
           "path": "2911-minimum-changes-to-make-k-semi-palindromes/2911-minimum-changes-to-make-k-semi-palindromes.py",
           "sha": "045341d13719168ba620b67117b4291169398eb0",
-          "lastSyncedAt": "2026-11-22T16:36:39.034Z"
+          "lastSyncedAt": "2026-11-28T17:05:45.283Z"
         }
       ]
     },
