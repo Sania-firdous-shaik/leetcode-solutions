@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-11-28T17:03:36.737Z",
+  "updatedAt": "2026-11-28T17:04:00.285Z",
   "problems": [
     {
       "frontendId": "332",
@@ -243,7 +243,7 @@
           "filename": "3947-maximum-number-of-items-from-sale-ii.py",
           "path": "3947-maximum-number-of-items-from-sale-ii/3947-maximum-number-of-items-from-sale-ii.py",
           "sha": "1456a39225578f805a069493dbefd5419a9376da",
-          "lastSyncedAt": "2026-11-28T17:03:36.737Z"
+          "lastSyncedAt": "2026-11-28T17:04:00.285Z"
         }
       ]
     },
