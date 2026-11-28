@@ -5,17 +5,16 @@ Contains topic wise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 282 | 74 | 137 | 71 |
+| 283 | 74 | 138 | 71 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 20 days | 145 |
+| 1 days | 20 days | 146 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-03 | 1 |
 | 2026-11-06 | 2 |
 | 2026-11-07 | 1 |
 | 2026-11-09 | 1 |
@@ -29,18 +28,19 @@ Contains topic wise list of solved problems.
 | 2026-11-20 | 1 |
 | 2026-11-22 | 1 |
 | 2026-11-23 | 1 |
+| 2026-11-28 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 163 | 58% |
+| Array | 164 | 58% |
 | String | 91 | 32% |
 | Hash Table | 69 | 24% |
 | Math | 69 | 24% |
 | Dynamic Programming | 60 | 21% |
-| Sorting | 41 | 15% |
-| Greedy | 37 | 13% |
+| Sorting | 42 | 15% |
+| Greedy | 38 | 13% |
 | Two Pointers | 33 | 12% |
 | Stack | 26 | 9% |
 | Binary Search | 21 | 7% |
@@ -50,7 +50,7 @@ Contains topic wise list of solved problems.
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 184 |
+| [Array](Topics/array/) | 185 |
 | [Backtracking](Topics/backtracking/) | 13 |
 | [Bellman–Ford Algorithm](Topics/bellman-ford-algorithm/) | 1 |
 | [Bidirectional Search](Topics/bidirectional-search/) | 2 |
@@ -88,10 +88,10 @@ Contains topic wise list of solved problems.
 | [Geometry](Topics/geometry/) | 4 |
 | [Graph Theory](Topics/graph/) | 12 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 4 |
-| [Greedy](Topics/greedy/) | 39 |
+| [Greedy](Topics/greedy/) | 40 |
 | [Hash Function](Topics/hash-function/) | 2 |
 | [Hash Table](Topics/hash-table/) | 80 |
-| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 12 |
+| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 13 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 2 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 2 |
 | [Linked List](Topics/linked-list/) | 11 |
@@ -119,7 +119,7 @@ Contains topic wise list of solved problems.
 | [Shortest Path](Topics/shortest-path/) | 4 |
 | [Simulation](Topics/simulation/) | 17 |
 | [Sliding Window](Topics/sliding-window/) | 15 |
-| [Sorting](Topics/sorting/) | 47 |
+| [Sorting](Topics/sorting/) | 48 |
 | [Sprague–Grundy Theorem](Topics/sprague-grundy-theorem/) | 1 |
 | [Stack](Topics/stack/) | 27 |
 | [String](Topics/string/) | 104 |
