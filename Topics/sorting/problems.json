@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-11-22T16:36:13.309Z",
+  "updatedAt": "2026-11-28T17:03:36.737Z",
   "problems": [
     {
       "frontendId": "15",
@@ -944,6 +944,26 @@
           "path": "3886-sum-of-sortable-integers/3886-sum-of-sortable-integers.py",
           "sha": "ec59ff2b0dac49fdb88dd6c9f1de39d304ace3bf",
           "lastSyncedAt": "2026-11-12T18:03:42.512Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3947",
+      "title": "Maximum Number of Items From Sale II",
+      "slug": "maximum-number-of-items-from-sale-ii",
+      "problemName": "3947-maximum-number-of-items-from-sale-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/",
+      "folderPath": "3947-maximum-number-of-items-from-sale-ii/",
+      "readmePath": "3947-maximum-number-of-items-from-sale-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3947-maximum-number-of-items-from-sale-ii.py",
+          "path": "3947-maximum-number-of-items-from-sale-ii/3947-maximum-number-of-items-from-sale-ii.py",
+          "sha": "1456a39225578f805a069493dbefd5419a9376da",
+          "lastSyncedAt": "2026-11-28T17:03:36.737Z"
         }
       ]
     }
