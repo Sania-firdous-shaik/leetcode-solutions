@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-11-22T16:36:50.334Z",
+  "updatedAt": "2026-11-28T17:04:39.183Z",
   "problems": [
     {
       "frontendId": "68",
@@ -244,6 +244,26 @@
           "path": "3069-distribute-elements-into-two-arrays-i/3069-distribute-elements-into-two-arrays-i.py",
           "sha": "d388bf024608d6b3f25ca46f1d8254f65d92cef4",
           "lastSyncedAt": "2026-10-08T16:17:37.667Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3360",
+      "title": "Stone Removal Game",
+      "slug": "stone-removal-game",
+      "problemName": "3360-stone-removal-game",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-removal-game/",
+      "folderPath": "3360-stone-removal-game/",
+      "readmePath": "3360-stone-removal-game/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3360-stone-removal-game.py",
+          "path": "3360-stone-removal-game/3360-stone-removal-game.py",
+          "sha": "5590f12f6e27215f504646f0f51eb5e5d268f36b",
+          "lastSyncedAt": "2026-11-28T17:04:39.183Z"
         }
       ]
     },
