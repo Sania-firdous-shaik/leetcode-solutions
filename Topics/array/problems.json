@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-28T17:04:11.782Z",
+  "updatedAt": "2026-11-28T17:04:21.883Z",
   "problems": [
     {
       "frontendId": "1",
@@ -3664,6 +3664,26 @@
           "path": "3904-smallest-stable-index-ii/3904-smallest-stable-index-ii.py",
           "sha": "95b6a8997c77cd65be1162f40fed4033f9bbceb7",
           "lastSyncedAt": "2026-10-08T16:14:22.100Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3934",
+      "title": "Smallest Unique Subarray",
+      "slug": "smallest-unique-subarray",
+      "problemName": "3934-smallest-unique-subarray",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-unique-subarray/",
+      "folderPath": "3934-smallest-unique-subarray/",
+      "readmePath": "3934-smallest-unique-subarray/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3934-smallest-unique-subarray.py",
+          "path": "3934-smallest-unique-subarray/3934-smallest-unique-subarray.py",
+          "sha": "69d357ebd013738442268c02c53e44ceef985728",
+          "lastSyncedAt": "2026-11-28T17:04:21.883Z"
         }
       ]
     },
