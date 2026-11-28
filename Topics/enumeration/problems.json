@@ -5,7 +5,7 @@
     "name": "Enumeration",
     "tagId": "61066"
   },
-  "updatedAt": "2026-11-12T18:03:42.512Z",
+  "updatedAt": "2026-11-28T17:04:48.283Z",
   "problems": [
     {
       "frontendId": "1291",
@@ -84,6 +84,26 @@
           "path": "3345-smallest-divisible-digit-product-i/3345-smallest-divisible-digit-product-i.py",
           "sha": "910758bf96ca0e6a8839f4b564caab92c62e83b7",
           "lastSyncedAt": "2026-09-30T17:11:35.838Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3411",
+      "title": "Maximum Subarray With Equal Products",
+      "slug": "maximum-subarray-with-equal-products",
+      "problemName": "3411-maximum-subarray-with-equal-products",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-subarray-with-equal-products/",
+      "folderPath": "3411-maximum-subarray-with-equal-products/",
+      "readmePath": "3411-maximum-subarray-with-equal-products/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3411-maximum-subarray-with-equal-products.py",
+          "path": "3411-maximum-subarray-with-equal-products/3411-maximum-subarray-with-equal-products.py",
+          "sha": "ef17c6bcb625e55276aaf2cd9fce0551cabdb14f",
+          "lastSyncedAt": "2026-11-28T17:04:48.283Z"
         }
       ]
     },
