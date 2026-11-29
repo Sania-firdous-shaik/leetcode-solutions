@@ -5,21 +5,16 @@ Contains topic wise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 283 | 74 | 138 | 71 |
+| 288 | 76 | 139 | 73 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 20 days | 146 |
+| 8 days | 20 days | 151 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-06 | 2 |
-| 2026-11-07 | 1 |
-| 2026-11-09 | 1 |
-| 2026-11-11 | 2 |
-| 2026-11-12 | 1 |
 | 2026-11-13 | 1 |
 | 2026-11-15 | 1 |
 | 2026-11-17 | 1 |
@@ -28,34 +23,39 @@ Contains topic wise list of solved problems.
 | 2026-11-20 | 1 |
 | 2026-11-22 | 1 |
 | 2026-11-23 | 1 |
+| 2026-11-24 | 1 |
+| 2026-11-25 | 1 |
+| 2026-11-26 | 1 |
+| 2026-11-27 | 1 |
 | 2026-11-28 | 1 |
+| 2026-11-29 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 164 | 58% |
+| Array | 167 | 58% |
 | String | 91 | 32% |
-| Hash Table | 69 | 24% |
-| Math | 69 | 24% |
-| Dynamic Programming | 60 | 21% |
+| Math | 71 | 25% |
+| Hash Table | 70 | 24% |
+| Dynamic Programming | 61 | 21% |
 | Sorting | 42 | 15% |
-| Greedy | 38 | 13% |
-| Two Pointers | 33 | 12% |
+| Greedy | 39 | 14% |
+| Two Pointers | 33 | 11% |
 | Stack | 26 | 9% |
-| Binary Search | 21 | 7% |
+| Binary Search | 22 | 8% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 185 |
+| [Array](Topics/array/) | 188 |
 | [Backtracking](Topics/backtracking/) | 13 |
 | [Bellman–Ford Algorithm](Topics/bellman-ford-algorithm/) | 1 |
 | [Bidirectional Search](Topics/bidirectional-search/) | 2 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 4 |
-| [Binary Search](Topics/binary-search/) | 22 |
+| [Binary Search](Topics/binary-search/) | 23 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 1 |
 | [Binary Tree](Topics/binary-tree/) | 4 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 15 |
@@ -75,8 +75,8 @@ Contains topic wise list of solved problems.
 | [Design](Topics/design/) | 6 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 9 |
 | [Doubly-Linked List](Topics/doubly-linked-list/) | 1 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 61 |
-| [Enumeration](Topics/enumeration/) | 13 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 62 |
+| [Enumeration](Topics/enumeration/) | 14 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 4 |
 | [Eulerian Circuit](Topics/eulerian-circuit/) | 2 |
 | [Eulerian Graph](Topics/eulerian-graph/) | 1 |
@@ -86,11 +86,11 @@ Contains topic wise list of solved problems.
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Game Theory](Topics/game-theory/) | 9 |
 | [Geometry](Topics/geometry/) | 4 |
-| [Graph Theory](Topics/graph/) | 12 |
+| [Graph Theory](Topics/graph/) | 13 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 4 |
-| [Greedy](Topics/greedy/) | 40 |
-| [Hash Function](Topics/hash-function/) | 2 |
-| [Hash Table](Topics/hash-table/) | 80 |
+| [Greedy](Topics/greedy/) | 41 |
+| [Hash Function](Topics/hash-function/) | 3 |
+| [Hash Table](Topics/hash-table/) | 81 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 13 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 2 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 2 |
@@ -98,7 +98,7 @@ Contains topic wise list of solved problems.
 | [Longest Common Subsequence](Topics/longest-common-subsequence/) | 1 |
 | [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 1 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 76 |
+| [Math](Topics/math/) | 78 |
 | [Matrix](Topics/matrix/) | 25 |
 | [Memoization](Topics/memoization/) | 4 |
 | [Merge Sort](Topics/merge-sort/) | 2 |
@@ -106,30 +106,31 @@ Contains topic wise list of solved problems.
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 5 |
 | [Nim Game](Topics/nim-game/) | 2 |
-| [Number Theory](Topics/number-theory/) | 7 |
+| [Number Theory](Topics/number-theory/) | 8 |
 | [Ordered Set](Topics/ordered-set/) | 3 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 21 |
 | [Queue](Topics/queue/) | 3 |
 | [Randomized](Topics/randomized/) | 2 |
 | [Recursion](Topics/recursion/) | 9 |
-| [Rolling Hash](Topics/rolling-hash/) | 2 |
+| [Rolling Hash](Topics/rolling-hash/) | 3 |
 | [Segment Tree](Topics/segment-tree/) | 11 |
 | [Semi-Eulerian Graph](Topics/semi-eulerian-graph/) | 1 |
 | [Shortest Path](Topics/shortest-path/) | 4 |
-| [Simulation](Topics/simulation/) | 17 |
-| [Sliding Window](Topics/sliding-window/) | 15 |
+| [Simulation](Topics/simulation/) | 18 |
+| [Sliding Window](Topics/sliding-window/) | 16 |
 | [Sorting](Topics/sorting/) | 48 |
 | [Sprague–Grundy Theorem](Topics/sprague-grundy-theorem/) | 1 |
 | [Stack](Topics/stack/) | 27 |
 | [String](Topics/string/) | 104 |
 | [String Matching](Topics/string-matching/) | 4 |
+| [Suffix Array](Topics/suffix-array/) | 1 |
 | [Sweep Line](Topics/sweep-line/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 1 |
 | [Tree](Topics/tree/) | 8 |
 | [Trie](Topics/trie/) | 5 |
 | [Two Pointers](Topics/two-pointers/) | 37 |
-| [Union-Find](Topics/union-find/) | 12 |
+| [Union-Find](Topics/union-find/) | 13 |
 | [Z Algorithm](Topics/z-algorithm/) | 3 |
 | [Zero-Sum Game](Topics/zero-sum-game/) | 7 |
 <!---LeetHub Summary End-->
