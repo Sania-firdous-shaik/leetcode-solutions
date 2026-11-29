@@ -5,7 +5,7 @@
     "name": "Graph Theory",
     "tagId": "24"
   },
-  "updatedAt": "2026-11-12T18:02:11.247Z",
+  "updatedAt": "2026-11-29T14:36:59.020Z",
   "problems": [
     {
       "frontendId": "133",
@@ -84,6 +84,26 @@
           "path": "0753-cracking-the-safe/0753-cracking-the-safe.py",
           "sha": "1af7917169e5e44a68c97c8d776c8412de39cf64",
           "lastSyncedAt": "2026-10-10T15:58:34.167Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2076",
+      "title": "Process Restricted Friend Requests",
+      "slug": "process-restricted-friend-requests",
+      "problemName": "2076-process-restricted-friend-requests",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/process-restricted-friend-requests/",
+      "folderPath": "2076-process-restricted-friend-requests/",
+      "readmePath": "2076-process-restricted-friend-requests/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2076-process-restricted-friend-requests.py",
+          "path": "2076-process-restricted-friend-requests/2076-process-restricted-friend-requests.py",
+          "sha": "3d33ef11a27d1d603683fb6dd26d0ecf9187353d",
+          "lastSyncedAt": "2026-11-29T14:36:59.020Z"
         }
       ]
     },
